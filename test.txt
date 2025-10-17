@@ -1,0 +1,1 @@
+{"densite": 23.0, "porosite": 45.0, "resistivite": 56000.0, "epaisseur": 1.0, "permeabilite": 54.0, "plage_1": 56.0, "plage_2": 1000.0}
